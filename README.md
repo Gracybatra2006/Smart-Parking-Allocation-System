@@ -1,10 +1,10 @@
-# Smart Parking Allocation System 🚗
+# Smart Parking Allocation System 
 
 A Java-based parking management application that intelligently allocates parking spaces according to vehicle availability time and walking distance from the entrance.
 
 The system dynamically generates a parking layout based on user-defined plot dimensions and manages vehicle allocation, slot availability, and parking records using Java Swing and MySQL.
 
-## 📌 Project Overview
+## Project Overview
 
 The Smart Parking Allocation System aims to make parking management more organized and efficient. Instead of assigning parking spaces randomly or simply selecting the nearest available slot, the system considers how much time a driver has available and the walking distance from the parking slot to the entrance.
 
@@ -12,7 +12,7 @@ Vehicles with more available time can be assigned farther parking spaces, while 
 
 The application also generates a parking layout according to the actual dimensions of the available plot, considering parking slots, driving aisles, entrance lanes, turning areas, and pedestrian pathways.
 
-## ✨ Features
+## Features
 
 - **Intelligent Parking Allocation:** Assigns parking slots based on vehicle availability time and walking distance.
 - **Dynamic Parking Layout:** Generates parking layouts according to user-defined plot length and width.
@@ -24,7 +24,7 @@ The application also generates a parking layout according to the actual dimensio
 - **Slot Release:** Allows users to release an occupied parking space.
 - **Database Integration:** Stores parking slots, vehicle records, and allocation details in MySQL.
 
-## 🛠️ Technologies Used
+## Technologies Used
 
 | Technology | Purpose |
 |---|---|
@@ -35,7 +35,7 @@ The application also generates a parking layout according to the actual dimensio
 | XAMPP | Local MySQL server |
 | VS Code | Development environment |
 
-## 📂 Project Structure
+## Project Structure
 
 ```text
 Smart-Parking-Allocation-System/
@@ -61,7 +61,7 @@ Smart-Parking-Allocation-System/
 └── README.md
 ```
 
-## ⚙️ Requirements
+## Requirements
 
 Before running the application, make sure you have:
 
@@ -71,7 +71,7 @@ Before running the application, make sure you have:
 - MySQL Connector/J included in the project.
 - Git (optional, for cloning the repository).
 
-## 🚀 Installation and Execution
+## Installation and Execution
 
 ### Step 1: Clone the Repository
 
@@ -140,7 +140,7 @@ java -cp ".;lib/*" Main
 
 The Smart Parking Allocation System GUI should now open.
 
-## 🖥️ Application Screenshots
+## Application Screenshots
 
 ### Application GUI
 
@@ -154,15 +154,12 @@ The Smart Parking Allocation System GUI should now open.
 
 ![Smart Parking Layout](screenshots/parking-layout.png)
 
-## 🎯 Project Objective
+## Project Objective
 
 The main objective of this project is to develop a practical parking management solution that improves parking-space utilization through time-based allocation, walking-distance consideration, and dynamic layout generation.
 
 It demonstrates how Java programming, database management, and graphical interfaces can be combined to solve a real-world parking management problem.
 
-## 👩‍💻 Contributors
-
-Developed as an academic project.
 
 ---
 
