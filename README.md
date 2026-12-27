@@ -140,27 +140,9 @@ java -cp ".;lib/*" Main
 
 The Smart Parking Allocation System GUI should now open.
 
-## Application Screenshots
-
-### Application GUI
-
-<!-- Add your application GUI screenshot here -->
-
-![Smart Parking Application GUI](screenshots/application-gui.png)
-
-### Dynamically Generated Parking Layout
-
-<!-- Add your parking layout screenshot here -->
-
-![Smart Parking Layout](screenshots/parking-layout.png)
-
 ## Project Objective
 
 The main objective of this project is to develop a practical parking management solution that improves parking-space utilization through time-based allocation, walking-distance consideration, and dynamic layout generation.
 
 It demonstrates how Java programming, database management, and graphical interfaces can be combined to solve a real-world parking management problem.
 
-
----
-
-**If you find this project useful, consider giving the repository a ⭐ on GitHub!**
