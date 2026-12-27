@@ -140,7 +140,7 @@ java -cp ".;lib/*" Main
 
 The Smart Parking Allocation System GUI should now open.
 
-## 🎯 Project Objective
+## Project Objective
 
 The main objective of this project is to develop a practical parking management solution that improves parking-space utilization through time-based allocation, walking-distance consideration, and dynamic layout generation.
 
